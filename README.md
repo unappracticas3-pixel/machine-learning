@@ -71,5 +71,4 @@ Este proyecto fue desarrollado con fines académicos y de aprendizaje práctico 
 
 ## Enlaces relevantes
 
-- Informe: informe_actividad05.html
 - Script principal: actividad05.py
