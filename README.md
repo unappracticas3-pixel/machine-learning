@@ -16,7 +16,6 @@ El proyecto incluye:
 - requirements.txt: dependencias necesarias para ejecutar el proyecto.
 - README.md: documentación general del proyecto.
 - eigenfaces_sample.png: imagen generada como ejemplo visual del proceso PCA.
-- informe_actividad05.html: informe en formato HTML con la explicación técnica del trabajo.
 
 ## Requisitos
 
